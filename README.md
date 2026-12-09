@@ -107,13 +107,13 @@ After installing a skill, open your project using your preferred AI agent.
 ### Codex
 
 ```text
-$google-play-compliance
+@google-play-compliance
 ```
 
 Example:
 
 ```text
-$google-play-compliance
+@google-play-compliance
 
 Audit this Android application for Google Play Closed Testing.
 ```
@@ -132,6 +132,8 @@ Example:
 Review this application for Google Play compliance and identify
 all missing requirements before production release.
 ```
+
+Other Codex clients may use `$google-play-compliance` or the skill picker. The exact discovery and invocation syntax varies by client version and interface.
 
 ### Other Compatible Agents
 
@@ -201,7 +203,7 @@ flowchart TD
     I --> J[Final Release Readiness Report]
 ```
 
-The skill performs an audit before making any project modifications.
+The skill requires a complete audit coverage matrix, evidence-based findings, and a separate Play Console checklist. It performs an audit before making any project modifications.
 
 Implementation begins only after explicit developer approval.
 
@@ -220,6 +222,8 @@ agent-skills/
 │   ├── SKILL.md
 │   ├── README.md
 │   ├── LICENSE
+│   ├── CHANGELOG.md
+│   ├── CAPABILITY-PRESERVATION.md
 │   ├── references/
 │   │   ├── compliance-checklist.md
 │   │   ├── official-policy-sources.md
@@ -228,12 +232,21 @@ agent-skills/
 │   │   ├── account-deletion-standard.md
 │   │   ├── data-safety-standard.md
 │   │   ├── android-release-standard.md
-│   │   └── testing-requirements.md
+│   │   ├── testing-requirements.md
+│   │   ├── audit-coverage-standard.md
+│   │   ├── data-lifecycle-standard.md
+│   │   ├── evidence-validation-standard.md
+│   │   ├── policy-classification-standard.md
+│   │   ├── report-validation-standard.md
+│   │   ├── play-console-readiness-standard.md
+│   │   └── evaluation-scenarios.md
 │   └── templates/
 │       ├── audit-report.md
 │       ├── remediation-plan.md
 │       ├── data-inventory.md
-│       └── final-release-report.md
+│       ├── final-release-report.md
+│       ├── coverage-matrix.md
+│       └── play-console-checklist.md
 └── ...
 ```
 

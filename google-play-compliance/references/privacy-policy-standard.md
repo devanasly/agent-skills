@@ -21,3 +21,5 @@ Google Play requires a privacy policy even for apps that do not access personal 
 
 ## Presentation and verification
 Use readable mobile-friendly layout, accessible typography, functional links, appropriate languages and existing design system. Verify public URL and in-app navigation. Compare every claim with code, backend, SDKs, consent and Data Safety. Unknown legal identity, contact, retention or provider behavior blocks finalization; ask the developer. Flag jurisdiction-specific legal review. Do not publish without separate authorization.
+
+When a public Privacy Policy URL is provided and network access is permitted, record the attempt date, HTTP result and redirects, HTTPS/TLS behavior, and whether the actual page content is reachable without authentication, geofencing or visitor edits. Check that it identifies the correct app or listed developer, is mobile-accessible, and matches the actual app behavior. Do not bypass TLS or treat DNS/network/tool failures as proof the website is unavailable; report the exact limitation and keep the result Unverified when reachability cannot be determined.

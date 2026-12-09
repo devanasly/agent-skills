@@ -1,7 +1,7 @@
 # Data inventory
 
-| Data type | Source / evidence | Purpose | Storage | Off-device | Recipients | Collected / shared per policy | Required / optional | Ephemeral | Transit encryption | Retention | Deletion | Disclosure / uncertainty |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Data category | Data source / evidence | Purpose | Processing location | Transmission / endpoint | Storage systems and copies | External recipients | Collection/sharing classification | Required / optional | Ephemeral | Transit encryption | Retention / backup | Deletion propagation | Policy disclosure | Evidence level / uncertainty |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 ## Console recommendations
-Map verified rows to current official Data Safety questions. Record exemptions, unknowns and developer confirmations. Reconcile with privacy policy and actual behavior.
+Trace each discovered category through collection, transmission, processing, storage, sharing, retention, backup and deletion. Storage mechanisms are discovered dynamically; do not assume a listed technology exists. Map verified rows to current official Data Safety questions. Record exceptions, unknown provider behavior, assumptions, developer confirmations and safe follow-up tests. Reconcile with Privacy Policy, account deletion, SDK behavior and actual app/backend evidence.
